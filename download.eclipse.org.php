@@ -25,6 +25,7 @@ require_once($host . "/eclipse.org-common/system/menu.class.php");
 require_once($host . "/eclipse.org-common/system/breadcrumbs.class.php");
 
 $App = new App();
+$App->preventCaching();
 $Nav  = new Nav();
 $Theme = $App->getThemeClass();
 $Breadcrumb = new Breadcrumb();

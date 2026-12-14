@@ -10,7 +10,6 @@ if ($query != "") {
   exit;
 }
 
-header( 'Cache-control: no cache' );
 $prefix = "www$test/";
 $pageTitle = "Downloads";
 $serverName = $_SERVER['SERVER_NAME'];
